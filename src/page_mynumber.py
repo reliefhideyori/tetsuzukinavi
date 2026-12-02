@@ -1,9 +1,10 @@
 SLUG = "mynumber"
 S1 = ("外国人住民の皆様へ マイナンバー制度とマイナンバーカードについて（総務省・デジタル庁）", "https://www.kojinbango-card.go.jp/hpsv/wpmng/assets/pdf/download/pamphlet-jp.pdf")
 S2 = ("マイナンバーカード（総務省）", "https://www.soumu.go.jp/kojinbango_card/03.html")
+S3 = ('マイナンバーカードとは（総務省、多言語）', 'https://www.soumu.go.jp/main_content/000510925.pdf')
 PAGE = {
  "date": "2026-11-06",
- "sources": [S1, S2],
+ "sources": [S1, S2, S3],
  "ja": {
   "title": "外国人のマイナンバーとマイナンバーカード", "crumb_last": "マイナンバー",
   "h1": "マイナンバーとマイナンバーカード：届く時期、申請、注意点",
@@ -37,6 +38,7 @@ PAGE = {
    {"h": "なくしたとき", "blocks": [
      ("p", "警察（交番）と市区町村の役所にすぐ届けます。カードをすぐ止めるには、フリーダイヤル <b>0120-0178-27</b>（多言語。言語によって時間が違います）に電話します。<sup><a href=\"#src\">[1]</a></sup>"),
    ]},
+   {"h": 'よくある質問', "blocks": [("details", [('マイナンバーカードは、申請してからどのくらいでできますか？', '申請からおよそ1か月で交付されます。<sup><a href="#src">[3]</a></sup>番号の通知が届くのは住民票ができてから2〜3週間ほどなので<sup><a href="#src">[1]</a></sup>、通知が届いてすぐ申請した場合でも、住所を届け出てからカードを受け取れるまで、1か月半〜2か月ほど以上を目安にしてください。'), ('「個人番号」とは何ですか？', 'マイナンバーのことです。12けたの番号で、社会保障、税、災害対策の分野の、法律で決められた行政の手続きで使われます。<sup><a href="#src">[1]</a></sup>'), ('マイナンバーとマイナンバーカードは同じですか？', '違います。マイナンバー（番号）は、住民票ができると決まり、通知が届きます。マイナンバーカードは顔写真つきのカードで、本人が申請したときだけ作られます。<sup><a href="#src">[1]</a></sup><sup><a href="#src">[2]</a></sup>')])]},
    {"h": "関連するページ", "blocks": [("related", [("arrival", "最初の2週間にすること"), ("kesehatan", "健康保険と医療費"), ("gaji", "手取り計算機")])]},
   ]},
  "id": {
@@ -72,6 +74,7 @@ PAGE = {
    {"h": "Jika kartu hilang", "blocks": [
      ("p", "Segera lapor ke polisi (koban) dan kantor kota. Untuk segera memblokir kartu, telepon bebas pulsa <b>0120-0178-27</b> (multibahasa, jam layanan berbeda per bahasa).<sup><a href=\"#src\">[1]</a></sup>"),
    ]},
+   {"h": 'Pertanyaan umum', "blocks": [("details", [('Berapa lama My Number Card jadi setelah mengajukan?', 'Kartu diterbitkan sekitar 1 bulan setelah pengajuan.<sup><a href="#src">[3]</a></sup> Surat pemberitahuan nomor datang sekitar 2–3 minggu setelah juminhyo Anda pertama kali dibuat<sup><a href="#src">[1]</a></sup>. Jadi, jika Anda mengajukan segera setelah surat datang, dari lapor alamat sampai kartu siap diambil perkirakan sekitar 1,5–2 bulan atau lebih.'), ('Apa itu kojin bango?', 'Kojin bango (nomor individu) adalah nama resmi My Number dalam bahasa Jepang. Nomor ini terdiri dari 12 angka dan dipakai untuk prosedur administrasi yang ditetapkan oleh undang-undang di bidang jaminan sosial, pajak, dan penanggulangan bencana.<sup><a href="#src">[1]</a></sup>'), ('Apakah My Number sama dengan My Number Card?', 'Tidak sama. My Number adalah nomornya, yang diberikan saat juminhyo Anda pertama kali dibuat; setelah itu surat pemberitahuannya dikirim. My Number Card adalah kartu berfoto wajah yang hanya dibuat jika Anda sendiri mengajukannya.<sup><a href="#src">[1]</a></sup><sup><a href="#src">[2]</a></sup>')])]},
    {"h": "Halaman terkait", "blocks": [("related", [("arrival", "Dua minggu pertama di Jepang"), ("kesehatan", "Asuransi kesehatan dan biaya berobat"), ("gaji", "Kalkulator gaji bersih")])]},
   ]},
 }

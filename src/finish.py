@@ -16,10 +16,10 @@ TITLES = {  # 自動の見出しが合わないページだけ
 }
 
 SEO = {  # 検索結果に出るタイトルと説明文（h1/lead と別にしたいページだけ）。2026-11-23 Search Console の表示回数上位を改善
- ("id", "mynumber"): ("My Number Orang Asing: Kapan Diterima dan Cara Buat Kartu | Tetsuzuki Navi",
-   "Surat My Number dikirim lewat pos tercatat sekitar 2–3 minggu setelah lapor alamat. Kartu pertama saat ini gratis. Cara daftar, masa berlaku, dan jika hilang."),
- ("id", "visa"): ("SSW, Magang, atau Ikusei Shuro? Perbedaan Visa Kerja Jepang | Tetsuzuki Navi",
-   "Magang (Ginou Jisshu) direncanakan diganti Ikusei Shuro mulai April 2027. Bandingkan lama tinggal, keluarga, bahasa Jepang, dan pindah kerja dalam satu tabel."),
+ ("id", "mynumber"): ("My Number untuk Orang Asing: Berapa Lama Kartu Jadi dan Cara Membuatnya | Tetsuzuki Navi",
+   "Surat pemberitahuan My Number datang sekitar 2–3 minggu setelah lapor alamat. My Number Card jadi sekitar 1 bulan setelah pengajuan, dan kartu pertama saat ini gratis. Cara mengajukan dan jika kartu hilang."),
+ ("id", "visa"): ("Perbedaan Ginou Jisshu, Ikusei Shuro, dan Tokutei Ginou (SSW) | Tetsuzuki Navi",
+   "Apa beda magang (Ginou Jisshu) dan Ikusei Shuro? Apa beda Ikusei Shuro dan SSW? Tujuan, lama kerja, bahasa Jepang, dan pindah perusahaan. Ikusei Shuro mulai April 2027."),
  ("id", "hak"): ("Upah Lembur, Cuti, dan Hari Libur di Jepang: Hak Pekerja Asing | Tetsuzuki Navi",
    "Upah lembur minimal 25% lebih tinggi. Setelah 6 bulan kerja, dapat 10 hari cuti berbayar. Sama untuk SSW dan magang. Juga aturan gaji, PHK, tempat konsultasi."),
  ("id", "epa"): ("Program G to G (EPA) Perawat dan Kaigo ke Jepang: Syarat dan Alur | Tetsuzuki Navi",
@@ -31,6 +31,8 @@ SEO = {  # 検索結果に出るタイトルと説明文（h1/lead と別にし�
  ("ja", "test"): ("JLPTとJFT-Basicの違いと受け方｜インドネシアでの日程・申し込み | 手続きナビ",
    "特定技能1号に必要な日本語はA2くらい。JFT-Basic（ほぼ毎月・結果はすぐ）とJLPT（インドネシアは7月と12月）の違い、申し込み方、点数をまとめました。"),
  # 2026-12-02 実際に日本からYahoo!・Bing検索で人が来ている日本語ページを、検索語に合わせて改善
+ ("ja", "hak"): ("有給休暇の日の給料はいくら？残業代25%・有給10日など働く人の権利 | 手続きナビ",
+   "有給休暇の日の給料は、平均賃金・通常の賃金・標準報酬月額の30分の1のどれか（就業規則で決める）。残業代は25%以上、6か月働くと有給10日。外国人にも同じ法律が適用されます。"),
  ("ja", "zairyu"): ("在留カードをなくしたら？再交付の手続き・持ち歩く義務・受け取り方 | 手続きナビ",
    "在留カードをなくしたら、警察に届けて14日以内に地方入管で再交付（無料）。16歳以上は常に持ち歩く義務があり、持っていないと20万円以下の罰金。空港での受け取りもまとめました。"),
  ("ja", "pindah"): ("特定技能の転職手続き：在留資格の変更許可と14日以内の届出 | 手続きナビ",
