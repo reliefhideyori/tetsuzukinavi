@@ -20,3 +20,8 @@ https://tetsuzukinavi.org — 日本で働く人のための公式情報ガイ�
 - 全ページの `<head>` に `/assets/count.js`（`src/finish.py` の `COUNT`）。ページを5秒表示するか、スクロール・タップしたときに1回だけ `/api/hit` に送る。ボットの多くは数えない。
 - `worker/index.js` の `hit()` が D1（binding `DB`）の表 `hits` に1行保存。IP は保存せず、その日だけの目印 `vid` に変える。表の作り方は `stats/schema.sql`、集計例は `stats/queries.sql`。
 - 運営者の端末を数えないようにするには、その端末で一度 `https://tetsuzukinavi.org/ja/?count=off` を開く（戻すときは `?count=on`）。
+
+## IndexNow（Bing などへの更新通知）
+- 鍵ファイル `site/<32桁の鍵>.txt`（公開してよい値。消さないこと）。
+- main に `site/` の変更が入ると、GitHub Actions の `IndexNow` が公開を3分待ってから変更ページを送る。
+- 全ページを送り直すときは Actions の `IndexNow` を手動実行（または `python3 src/indexnow.py`）。
